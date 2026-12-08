@@ -2,8 +2,7 @@
 
 An interactive, single-file web app for exploring **TE and TM modes in rectangular waveguides**.
 
-Open it in a browser and play with `m`, `n`, guide dimensions, and operating frequency. See the field patterns, cutoff behaviour, and propagation in real time — no install, no build step, no dependencies.
-
+Open it in a browser and play with `m`, `n`, guide dimensions, and operating frequency. See the field patterns, cutoff behavior, and propagation in real time.
 **Live demo:** https://opticwgsim.pages.dev/
 
 ---
